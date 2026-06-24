@@ -2,25 +2,30 @@
   "name": "nextjs-blog",
   "version": "1.0.0",
   "private": true,
+  "type": "module",
   "scripts": {
-    "dev": "next dev",
+    "dev": "next dev --turbopack",
     "build": "next build",
     "start": "next start"
   },
   "dependencies": {
     "clsx": "^2.1.1",
     "date-fns": "^4.4.0",
+    "git": "^0.1.5",
     "gray-matter": "^4.0.3",
-    "init": "^0.1.2",
-    "next": "^16.2.9",
-    "npx": "^3.0.0",
-    "react": "^19.2.7",
-    "react-dom": "^19.2.7"
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "remark": "^15.0.1",
+    "remark-html": "^16.0.1"
   },
   "devDependencies": {
     "autoprefixer": "^10.5.0",
     "postcss": "^8.5.15",
     "sass": "^1.10.0",
     "tailwindcss": "^4.3.1"
+  },
+  "engines": {
+    "node": ">=18"
   }
 }
